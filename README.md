@@ -2,6 +2,8 @@
 
 [![skills.sh](https://skills.sh/b/ryandelauz/peptide-library-mcp)](https://skills.sh/ryandelauz/peptide-library-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ryandelauz-peptide-library-mcp-874e83e9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ryandelauz-peptide-library-mcp-874e83e9)
+
 Evidence-based peptide research for AI assistants: cited research profiles, human and preclinical evidence kept apart, human evidence quality (risk of bias, GRADE), mechanisms, FDA/WADA status, comparisons and educational arithmetic. Peptide Library is an independent research library ([methodology](https://peptidelibrary.app/methodology)); this repository is how agents connect to it, through a remote [Model Context Protocol](https://modelcontextprotocol.io) server or as installable Agent Skills.
 
 Use it when an assistant needs a citable answer to questions like "how much of the BPC-157 research is in humans?" or "what is the FDA status of tirzepatide?", instead of guessing from training data.
